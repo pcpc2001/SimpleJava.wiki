@@ -27,4 +27,23 @@ set APPDATA=%HOME%/appData
 rem Launch the git bash
 start git-bash.exe
 ```
+Change "user" in the line "set Home=/home/user" to your user name.  This can be anything you like, but make sure it is all lower cases and no spaces.
+For example:
+``` bat
+set HOME=/home/joe
+```
+Save and close the file.
+
+4.  From the PortableGitDev folder, double click on "home" folder.  You should see a sub-folder named "user".  Rename the folder to the same user name you just created in step 3.
+
+5.  You are ready to start Bash.  Go back to PortableGitDev folder and double click on "run.bat".  DO NOT USE "git-bash.exe" DIRECTLY.  You should see a Bash terminal in couple seconds (First login may take longer).
+
+6.  Verify everything works by typing 
+```
+java -version
+```
+```
+javac
+```
+
 .... Work in Progress
