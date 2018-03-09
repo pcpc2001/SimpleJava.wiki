@@ -82,4 +82,3 @@ You should see a "successfully authenticated" message.
 ### What to do next?
 There are more software or plug-ins you can add to this environment.  I will cover that later as needed.
 
-.... Work in Progress
