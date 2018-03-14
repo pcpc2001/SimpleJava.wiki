@@ -34,7 +34,7 @@ set HOME=/home/joe
 ```
 Save and close the file.
 
-4.  From the PortableGitDev folder, double click on "home" folder.  You should see a sub-folder named "user".  Rename the folder to the same user name you just created in step 3.  (Right click on the icon and select rename.)
+4.  From the PortableGitDev folder, double click on "home" folder.  You should see a sub-folder named "user".  Rename the "user" folder to the same user name you just created in step 3.  (Right click on the icon and select rename.)  You should have a folder within "home" folder that is your user name.
 
 5.  You are ready to start Bash.  Go back to PortableGitDev folder and double click on "run.bat".  DO NOT USE "git-bash.exe" DIRECTLY.  You should see a Bash terminal in couple seconds (First login may take longer).
 
